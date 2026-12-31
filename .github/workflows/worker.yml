@@ -25,9 +25,9 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-small-v1
 
-      - name: Run the ClipMake worker
+      -       - name: Run the ClipMake worker
         env:
-          env:
-  CONVEX_URL: https://tremendous-bird-965.convex.cloud
-  WORKER_JOB_KIND: ${{ github.event_name }}
-run: curl -fsSL "https://tremendous-bird-965.convex.site/worker/bootstrap.sh" | bash
+          CONVEX_URL: https://tremendous-bird-965.convex.cloud
+          WORKER_JOB_KIND: ${{ github.event_name }}
+        run: |
+          curl -fsSL "https://tremendous-bird-965.convex.site/worker/bootstrap.sh" | bash
