@@ -27,6 +27,7 @@ jobs:
 
       - name: Run the ClipMake worker
         env:
-          CONVEX_URL: https://valuable-kudu-909.convex.cloud
-          WORKER_JOB_KIND: ${{ github.event_name }}
-        run: curl -fsSL "https://valuable-kudu-909.convex.site/worker/bootstrap.sh" | bash
+          env:
+  CONVEX_URL: https://tremendous-bird-965.convex.cloud
+  WORKER_JOB_KIND: ${{ github.event_name }}
+run: curl -fsSL "https://tremendous-bird-965.convex.site/worker/bootstrap.sh" | bash
